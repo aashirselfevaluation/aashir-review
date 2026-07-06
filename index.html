@@ -267,34 +267,6 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(
   </div>
 </div>
 
-<!-- ══ DASHBOARD (shown on login page) ══ -->
-<div id="dashboard-bar" style="background:#111;border-top:1px solid #2E2E2E;padding:1rem 2rem;display:none">
-  <div style="max-width:900px;margin:0 auto;display:flex;gap:1.5rem;flex-wrap:wrap;align-items:center">
-    <span style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)">Submission Status</span>
-    <div style="display:flex;gap:1rem;flex-wrap:wrap;flex:1">
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.6rem 1.2rem;display:flex;align-items:center;gap:8px">
-        <span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block"></span>
-        <span style="font-size:13px;color:var(--text)"><b id="dash-submitted">0</b> <span style="color:var(--text-muted)">submitted</span></span>
-      </div>
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.6rem 1.2rem;display:flex;align-items:center;gap:8px">
-        <span style="width:8px;height:8px;border-radius:50%;background:#DC2626;display:inline-block"></span>
-        <span style="font-size:13px;color:var(--text)"><b id="dash-pending">0</b> <span style="color:var(--text-muted)">pending</span></span>
-      </div>
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.6rem 1.2rem;display:flex;align-items:center;gap:8px">
-        <span style="width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block"></span>
-        <span style="font-size:13px;color:var(--text)"><b id="dash-total">0</b> <span style="color:var(--text-muted)">total employees</span></span>
-      </div>
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.6rem 1.2rem;min-width:140px">
-        <div style="font-size:10px;color:var(--text-muted);margin-bottom:3px">COMPLETION</div>
-        <div style="background:var(--surface2);border-radius:4px;height:6px;overflow:hidden">
-          <div id="dash-bar" style="height:100%;background:var(--accent);width:0%;transition:width .4s"></div>
-        </div>
-        <div style="font-size:11px;color:var(--text-muted);margin-top:3px" id="dash-pct">0%</div>
-      </div>
-    </div>
-  </div>
-</div>
-
 <!-- ══ INNER SHELL ══ -->
 <div id="inner-shell" style="display:none">
   <div class="page-header">
